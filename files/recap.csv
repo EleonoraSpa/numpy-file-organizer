@@ -1,0 +1,14 @@
+filename,type,size_bytes
+bw,images,94926
+ciao,docs,12
+daffodil,images,24657
+eclipse,images,64243
+pippo,docs,8299
+recap,unknown,0
+song1,audio,1087849
+song2,audio,764176
+trump,images,10195
+test_imm,images,94926
+test_audio,audio,764176
+test_testo,docs,119
+test,unknown,119
